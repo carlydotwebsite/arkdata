@@ -34,17 +34,17 @@ pub static CONFIG: Lazy<Settings> = Lazy::new(|| {
     settings.server_url = match settings.server {
         Server::US => ServerLink {
             version: String::from(
-                "https://ark-us-static-online.yo-star.com/assetbundle/official/Android/version",
+                "https://ark-us-static-online.yo-star.com/assetbundle/official/Windows/version",
             ),
             base: String::from(
-                "https://ark-us-static-online.yo-star.com/assetbundle/official/Android",
+                "https://ark-us-static-online.yo-star.com/assetbundle/official/Windows",
             ),
         },
         Server::CN => ServerLink {
             version: String::from(
-                "https://ak-conf.hypergryph.com/config/prod/official/Android/version",
+                "https://ak-conf.hypergryph.com/config/prod/official/Windows/version",
             ),
-            base: String::from("https://ak.hycdn.cn/assetbundle/official/Android"),
+            base: String::from("https://ak.hycdn.cn/assetbundle/official/Windows"),
         },
     };
 
