@@ -3,10 +3,10 @@ name = "arkdata"
 version = "2.0.0"
 description = "Arknights game data"
 license = "AGPL-3.0-or-later"
-authors = ["astral4 <88992929+astral4@users.noreply.github.com>"]
+authors = ["carly <carly@carly.website>", "astral4 <88992929+astral4@users.noreply.github.com>"]
 readme = "README.md"
-homepage = "https://github.com/astral4/arkdata"
-repository = "https://github.com/astral4/arkdata"
+homepage = "https://github.com/carlydotwebsite/arkdata"
+repository = "https://github.com/carlydotwebsite/arkdata"
 
 [tool.poetry.dependencies]
 python = "^3.12"
