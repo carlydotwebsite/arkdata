@@ -19,7 +19,7 @@ path_whitelist = [
     "avg/characters/", # story character sprites
     "avg/bg/", # story background images
 	"avg/backgrounds/", # story background images (new)
-    "avg/cutin",
+    #"avg/cutin",
     "spritepack/ui_equip_big_img", # module arts
     "avg/items/", # story item arts
     "spritepack/ui_char_avatar", # op faces
@@ -29,12 +29,12 @@ path_whitelist = [
     "chararts/", # avatars (main char art)
     "storyentrypic", # intelligence archive story record pics
     "trialtitle", # title bar for archive stories
-    "char_portrait_", # images used in squad select
-    "raw/avg/effects/background",
-    "raw/avg/effects/image",
-    "raw/mixstory/kv",
-    "raw/mixstory/retrobkg",
-    "raw/mixstory/title",
-    "raw/mixstory/deco",
-    "raw/mixstory/abbr"
+    "char_portrait_" # images used in squad select
+    #"raw/avg/effects/background",
+    #"raw/avg/effects/image",
+    #"raw/mixstory/kv",
+    #"raw/mixstory/retrobkg",
+    #"raw/mixstory/title",
+    #"raw/mixstory/deco",
+    #"raw/mixstory/abbr"
 ]
