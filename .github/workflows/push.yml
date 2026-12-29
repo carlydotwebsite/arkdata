@@ -18,15 +18,10 @@ jobs:
         run: |
             curl https://raw.githubusercontent.com/carlydotwebsite/arkdata/main/cmp_version.py > cmp_version.py
             curl https://raw.githubusercontent.com/carlydotwebsite/arkdata/main/cache/versions.json > versions.json
-      #- id: early
-      #  name: Early exit
-      #  run: |
-      #    python cmp_version.py
-      #    if [ -f "NO_UPDATE_NEEDED" ]; then
-      #      echo "status=failure" >> $GITHUB_OUTPUT
-      #    else
-      #      echo "status=success" >> $GITHUB_OUTPUT
-      #    fi
+      - id: early
+        name: Early exit
+        run: |
+          echo "status=success" >> $GITHUB_OUTPUT
   main:
     runs-on: ubuntu-22.04
     needs: check
