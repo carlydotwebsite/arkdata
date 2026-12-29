@@ -16,12 +16,25 @@ output_dir = "assets"
 
 # Optional; an asset will only be processed if its path contains one of the paths in this list
 path_whitelist = [
-    "avg/", # story images
+    "avg/characters/", # story character sprites
+    "avg/bg/", # story background images
+	"avg/backgrounds/", # story background images (new)
+    "avg/cutin",
+    "spritepack/ui_equip_big_img", # module arts
+    "avg/items/", # story item arts
+    "spritepack/ui_char_avatar", # op faces
+    "avg/imgs/", # story images
+	"avg/images/", # story images (new path)
     "raw/video/", # embeded videos (amiya xform, chapter intros, etc.)
-# above comments are all guesses, below should be fully accurate:
-    "arts/", # various class icons
     "chararts/", # avatars (main char art)
     "storyentrypic", # intelligence archive story record pics
     "trialtitle", # title bar for archive stories
     "char_portrait_", # images used in squad select
+    "raw/avg/effects/background",
+    "raw/avg/effects/image",
+    "raw/mixstory/kv",
+    "raw/mixstory/retrobkg",
+    "raw/mixstory/title",
+    "raw/mixstory/deco",
+    "raw/mixstory/abbr"
 ]
