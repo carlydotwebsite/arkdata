@@ -77,7 +77,7 @@ jobs:
 
       - name: Install modified kawapack
         run: |
-          pip install git+https://github.com/carlydotwebsite/kawapack
+          pip install git+https://github.com/arkdata/kawapack
           pip freeze
 
       - name: Update config with sounds
